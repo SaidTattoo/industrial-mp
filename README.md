@@ -1,3 +1,15 @@
+```
+docker run -d --name postgres -e POSTGRES_PASSWORD=123456789 -e POSTGRES_USER=postgres -e POSTGRES_DB=postgres -p 5432:5432 -v postgres_data:/var/lib/postgresql/data postgres:16
+```
+
+
+
+
+
+
+
+
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
